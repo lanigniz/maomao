@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://cqasafqkdu4qu"]
+
+[ext_resource type="Texture2D" uid="uid://ds4fvsjmv008g" path="res://assets/sprites/body/Body.png" id="1_w8y3b"]
+[ext_resource type="Texture2D" uid="uid://cxak843v52prh" path="res://assets/sprites/body/LegOut.png" id="2_04mxk"]
+
+[node name="Node2D" type="Node2D" unique_id=1594922063]
+
+[node name="Polygon2D2" type="Polygon2D" parent="." unique_id=726082803]
+texture = ExtResource("1_w8y3b")
+polygon = PackedVector2Array(45.06444, -1.7953739, 50.57771, 8.807065, 74.32718, 9.655261, 84.50551, 12.623942, 92.56337, 18.56131, 93.41156, 34.677017, 86.62599, 44.431263, 69.23801, 52.065018, 62.028347, 55.4578, 49.72951, 60.97107, 34.462, 62.667458, 15.377609, 59.274673, 9.864342, 54.18551, -4.9790726, 41.462578, 6.8956604, 17.713116, 24.283657, -0.94717884)
+uv = PackedVector2Array(45.06444, -1.7953739, 50.57771, 8.807065, 74.32718, 9.655261, 84.50551, 12.623942, 92.56337, 18.56131, 93.41156, 34.677017, 86.62599, 44.431263, 69.23801, 52.065018, 62.028347, 55.4578, 49.72951, 60.97107, 34.462, 62.667458, 15.377609, 59.274673, 9.864342, 54.18551, -4.9790726, 41.462578, 6.8956604, 17.713116, 24.283657, -0.94717884)
+
+[node name="Polygon2D" type="Polygon2D" parent="Polygon2D2" unique_id=776683601]
+position = Vector2(56, 10)
+texture = ExtResource("2_04mxk")
+skeleton = NodePath("../../Skeleton2D")
+polygon = PackedVector2Array(17.698275, 9.430206, 25.383146, 9.430206, 32.413986, 13.681413, 35.357132, 19.077175, 34.65831, 32.424114, 30.023682, 42.562366, 27.127037, 54.438602, 22.785744, 62.83545, 12.647495, 59.938805, 7.4335365, 51.828205, 1.9299126, 41.400288, -2.019104, 31.59872, 0.6142082, 16.32551, 11.674118, 9.4789)
+uv = PackedVector2Array(17.698275, 9.430206, 25.383146, 9.430206, 32.413986, 13.681413, 35.357132, 19.077175, 34.65831, 32.424114, 30.023682, 42.562366, 27.127037, 54.438602, 22.785744, 62.83545, 12.647495, 59.938805, 7.4335365, 51.828205, 1.9299126, 41.400288, -2.019104, 31.59872, 0.6142082, 16.32551, 11.674118, 9.4789)
+bones = ["Bone2D", PackedFloat32Array(1, 1, 1, 1, 1, 0.74, 0.74, 0.74, 0.74, 0.74, 0.74, 0.74, 0.74, 1), "Bone2D/Bone2D", PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1), "Bone2D/Bone2D/Bone2D", PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1)]
+
+[node name="Skeleton2D" type="Skeleton2D" parent="." unique_id=1823684065]
+
+[node name="Bone2D" type="Bone2D" parent="Skeleton2D" unique_id=1497944249]
+position = Vector2(36, 27)
+rotation = 0.06887525
+rest = Transform2D(1, 0, 0, 1, 36, 27)
+
+[node name="Bone2D" type="Bone2D" parent="Skeleton2D/Bone2D" unique_id=1347777187]
+position = Vector2(26, 1)
+rotation = -0.056557763
+rest = Transform2D(1, 0, 0, 1, 26, 1)
+
+[node name="Bone2D" type="Bone2D" parent="Skeleton2D/Bone2D/Bone2D" unique_id=791374547]
+position = Vector2(17, 7)
+rotation = 1.359551
+rest = Transform2D(-0.08608787, 0.9962875, -0.9962875, -0.08608787, 17, 7)

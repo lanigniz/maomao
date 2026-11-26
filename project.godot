@@ -1,0 +1,42 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[animation]
+
+compatibility/default_parent_skeleton_in_mesh_instance_3d=true
+
+[application]
+
+config/name="maomao (Copy)"
+run/main_scene="uid://dcg5w65x0u2u0"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+run/max_fps=10
+run/low_processor_mode=true
+boot_splash/bg_color=Color(0.14117648, 0.14117648, 0.14117648, 0)
+boot_splash/show_image=false
+config/windows_native_icon="res://assets/sprites/icon/output128.ico"
+
+[display]
+
+window/size/viewport_width=100
+window/size/viewport_height=100
+window/size/resizable=false
+window/size/borderless=true
+window/size/always_on_top=true
+window/size/transparent=true
+window/size/minimize_disabled=true
+window/energy_saving/keep_screen_on=false
+window/per_pixel_transparency/allowed=true
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+viewport/transparent_background=true
